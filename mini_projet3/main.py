@@ -605,7 +605,10 @@ class FenetreCircuit(QWidget):
         self.diagramme.addItem(self.barres)
 
     def _configurer_axes(self) -> None:
-        """Met les axes en noir et affiche R1, R2, R3 sous les barres."""
+        """Met les axes en noir et affiche R1, R2, R3 sous les barres.
+
+        Author: Hakim
+        """
         for nom_axe in ("left", "bottom"):
             axe = self.diagramme.getAxis(nom_axe)
             axe.setPen("k")
@@ -792,6 +795,8 @@ class FenetreCircuit(QWidget):
 
         Returns:
             Le texte des résultats, une grandeur par ligne.
+
+        Author: Hakim
         """
         lignes = [
             f"R totale = {resistance_totale:.0f} Ω",
